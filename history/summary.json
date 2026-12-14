@@ -4,15 +4,15 @@
     "url": "s.tiagoaquino.com",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "casa",
-    "status": "down",
-    "uptime": "99.16%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.05%",
+    "status": "up",
+    "uptime": "99.05%",
+    "uptimeDay": "37.92%",
+    "uptimeWeek": "91.13%",
+    "uptimeMonth": "97.96%",
+    "uptimeYear": "98.88%",
     "time": 174,
-    "timeDay": 158,
-    "timeWeek": 179,
+    "timeDay": 177,
+    "timeWeek": 185,
     "timeMonth": 179,
     "timeYear": 173,
     "dailyMinutesDown": {
@@ -28,7 +28,8 @@
       "2026-07-11": 933,
       "2026-07-24": 61,
       "2026-10-11": 408,
-      "2026-12-13": 0
+      "2026-12-14": 273,
+      "2026-12-13": 620
     }
   }
 ]
